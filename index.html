@@ -60,7 +60,7 @@
 <p class="news-item"><span class="date">2024.01</span><span>I will join the <a href="https://siyuhuang.github.io/lab/">Vision and Learning Lab</a> at Clemson University as a PhD student!</span></p></td></tr></tbody></table>
 <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:auto"><tbody><tr><td style="padding:20px"><h2>Honors &amp; Awards</h2></td></tr></tbody></table><div class="section-text"><p class="news-item"><span class="date">2025.04</span><span>Rising Researcher Award from Clemson University</span></p><p class="news-item"><span class="date">2025.03</span><span>ICLR Student Travel Award</span></p></div>
 <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:auto"><tbody><tr><td style="padding:20px"><h2>Selected Publications</h2><p>* indicates equal contribution</p></td></tr></tbody></table><table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:auto" id="selected-publications"><tbody><tr id="scope4d-paper">
-<td style="padding:20px;width:25%;vertical-align:middle"><div class="one"><img src="images/chaoyi/scope4d.png" alt="SCOPE-4D teaser">
+<td style="padding:20px;width:25%;vertical-align:middle"><div class="one"><img src="images/chaoyi/thumbs/scope4d.jpg" alt="SCOPE-4D teaser">
 <div class="two scope-comparison" id="scope4d-preview"><div class="comparison-labels"><span>Ours</span><span>SM4RT</span></div><video id="scope4d-video" muted loop playsinline preload="none" aria-label="Synchronized Ours and SM4RT tissue tracking comparison"><source src="images/chaoyi/scope4d-tracking-comparison.mp4" type="video/mp4"></video></div></div></td>
 <td style="padding:20px;width:75%;vertical-align:middle">
 <span class="papertitle">SCOPE-4D: Endoscopic 4D Geometry Foundation Models</span><br>
@@ -77,7 +77,7 @@
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
 
-          <img src="images/chaoyi/ff3r.png">
+          <img src="images/chaoyi/thumbs/ff3r.jpg">
         </div>
 
 
@@ -109,21 +109,23 @@
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <div class="two" id="lrf_image">
-            <video muted autoplay loop playsinline>
+            <video muted loop playsinline preload="none">
               <source src="images/chaoyi/final_combined_video_with_text.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <img src="images/chaoyi/first_frame_lrf.png">
+          <img src="images/chaoyi/thumbs/first_frame_lrf.jpg">
         </div>
 
         <script type="text/javascript">
           function lrf_start() {
-            document.getElementById('lrf_image').style.opacity = "1";
+            var box = document.getElementById('lrf_image'), v = box.querySelector('video');
+            v.play().then(function () { box.style.opacity = "1"; }).catch(function () {});
           }
 
           function lrf_stop() {
-            document.getElementById('lrf_image').style.opacity = "0";
+            var box = document.getElementById('lrf_image');
+            box.style.opacity = "0"; box.querySelector('video').pause();
           }
           lrf_stop()
         </script>
@@ -153,20 +155,22 @@
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <div class="two" id="enhancer_image">
-            <video muted autoplay loop playsinline>
+            <video muted loop playsinline preload="none">
               <source src="images/chaoyi/3DGS-Enhancer.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <img src="images/chaoyi/3DGS-Enhancer_frame1.jpg">
+          <img src="images/chaoyi/thumbs/3DGS-Enhancer_frame1.jpg">
         </div>
         <script type="text/javascript">
           function enhancer_start() {
-            document.getElementById('enhancer_image').style.opacity = "1";
+            var box = document.getElementById('enhancer_image'), v = box.querySelector('video');
+            v.play().then(function () { box.style.opacity = "1"; }).catch(function () {});
           }
 
           function enhancer_stop() {
-            document.getElementById('enhancer_image').style.opacity = "0";
+            var box = document.getElementById('enhancer_image');
+            box.style.opacity = "0"; box.querySelector('video').pause();
           }
           enhancer_stop()
         </script>
@@ -196,7 +200,7 @@
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
 
-          <img src="images/chaoyi/b_splatting.png">
+          <img src="images/chaoyi/thumbs/b_splatting.jpg">
         </div>
 
 
@@ -223,7 +227,7 @@
       </td>
     </tr></tbody></table><table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:auto"><tbody><tr><td style="padding:20px"><h2>Other Publications</h2></td></tr></tbody></table><table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:auto" id="other-publications"><tbody><tr id="lang-svg">
       <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one"><img src="images/chaoyi/lang-svg.png" alt="Lang-SVG teaser showing hierarchical image vectorization and semantic structure"></div>
+        <div class="one"><img src="images/chaoyi/thumbs/lang-svg.jpg" alt="Lang-SVG teaser showing hierarchical image vectorization and semantic structure"></div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <span class="papertitle">Lang-SVG: Hierarchical Image Vectorization with Language Priors</span><br>
@@ -241,7 +245,7 @@
       </td>
     </tr>
 <tr id="xclipgs">
-<td style="padding:20px;width:25%;vertical-align:middle"><div class="one"><img src="images/chaoyi/xclipgs.jpg" alt="XClipGS medical volume clipping comparison"></div></td>
+<td style="padding:20px;width:25%;vertical-align:middle"><div class="one"><img src="images/chaoyi/thumbs/xclipgs.jpg" alt="XClipGS medical volume clipping comparison"></div></td>
 <td style="padding:20px;width:75%;vertical-align:middle">
 <span class="papertitle">XClipGS: Exact Half-Space Clipping for Medical Volume Gaussian Splatting</span><br>
 <a href="https://www.gaozhongpai.com/home">Zhongpai Gao</a>,
@@ -258,7 +262,7 @@
 <p>XClipGS combines an exact, differentiable clipping operator with interior supervision for Gaussian splatting of medical volumes, revealing internal anatomy with accurate cut surfaces and reduced leakage at interactive rendering speeds.</p>
 </td></tr>
 <tr>
-<td style="padding:20px;width:25%;vertical-align:middle"><div class="one"><img src="images/chaoyi/adsd.png" alt="ADSD threat model overview"></div></td>
+<td style="padding:20px;width:25%;vertical-align:middle"><div class="one"><img src="images/chaoyi/thumbs/adsd.jpg" alt="ADSD threat model overview"></div></td>
 <td style="padding:20px;width:75%;vertical-align:middle">
 <span class="papertitle">Adversarial Prompts for Acceptance Collapse in Speculative Decoding</span><br>
 <a href="https://ulairii.github.io/">Run Wang</a>,
@@ -277,7 +281,7 @@
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
 
-          <img src="images/chaoyi/flexmap.png">
+          <img src="images/chaoyi/thumbs/flexmap.jpg">
         </div>
 
 
@@ -304,7 +308,7 @@
     </tr>
 <tr id="fast-2dgs">
       <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one"><img src="images/chaoyi/fast2dgs.jpg" alt="Fast 2DGS teaser: reconstruction quality over time and method overview"></div>
+        <div class="one"><img src="images/chaoyi/thumbs/fast2dgs.jpg" alt="Fast 2DGS teaser: reconstruction quality over time and method overview"></div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <span class="papertitle">Fast 2DGS: Efficient Image Representation with Deep Gaussian Prior</span><br>
