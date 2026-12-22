@@ -174,9 +174,8 @@ span.highlight { background-color: #ffffd0; }
 .comparison-labels span { width: 50%; text-align: center; font-size: 11px; font-weight: 700; color: #111; line-height: 1.3; }
 .one .scope-comparison video { width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: contain; }
 
-/* Other publications: text-only list grouped by year */
+/* Other publications: text-only list */
 .publist { margin: 0 20px 12px; }
-.publist h3 { margin: 14px 0 4px; color: var(--muted); font-size: 16px; font-weight: 700; }
 .publist ul { margin: 0; padding: 0; list-style: none; }
 .publist li { padding: 8px 0; scroll-margin-top: 12px; }
 .publist .papertitle { font-size: 15px; }
