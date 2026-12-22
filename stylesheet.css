@@ -143,11 +143,11 @@ h2 + .news-item { margin-top: 10px; }
 
 /* Publications */
 .papertitle { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 16px; font-weight: 700; line-height: 1.35; color: #000; }
-#selected-publications td, #other-publications td { padding: 16px 20px !important; transition: background-color .15s; }
-#selected-publications tr:hover td, #other-publications tr:hover td { background: var(--soft); }
-#selected-publications td:first-child, #other-publications td:first-child { border-radius: 10px 0 0 10px; }
-#selected-publications td:last-child, #other-publications td:last-child { border-radius: 0 10px 10px 0; }
-#selected-publications td p, #other-publications td p { margin: 8px 0 0; color: #3d444d; font-size: 14.5px; }
+#selected-publications td { padding: 16px 20px !important; transition: background-color .15s; }
+#selected-publications tr:hover td { background: var(--soft); }
+#selected-publications td:first-child { border-radius: 10px 0 0 10px; }
+#selected-publications td:last-child { border-radius: 0 10px 10px 0; }
+#selected-publications td p { margin: 8px 0 0; color: #3d444d; font-size: 14.5px; }
 
 .one {
   width: 270px;
@@ -174,13 +174,20 @@ span.highlight { background-color: #ffffd0; }
 .comparison-labels span { width: 50%; text-align: center; font-size: 11px; font-weight: 700; color: #111; line-height: 1.3; }
 .one .scope-comparison video { width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: contain; }
 
+/* Other publications: text-only list grouped by year */
+.publist { margin: 0 20px 12px; }
+.publist h3 { margin: 14px 0 4px; color: var(--muted); font-size: 16px; font-weight: 700; }
+.publist ul { margin: 0; padding: 0; list-style: none; }
+.publist li { padding: 8px 0; scroll-margin-top: 12px; }
+.publist .papertitle { font-size: 15px; }
+
 footer { padding: 28px 20px 0; text-align: right; }
 footer p, footer a { font-size: 12px; color: var(--muted); }
 
 /* Wider screens: fixed picture column */
 @media (min-width: 641px) {
-  #selected-publications td:first-child, #other-publications td:first-child { width: 270px !important; padding-right: 8px !important; }
-  #selected-publications td:last-child, #other-publications td:last-child { width: auto !important; }
+  #selected-publications td:first-child { width: 270px !important; padding-right: 8px !important; }
+  #selected-publications td:last-child { width: auto !important; }
 }
 
 /* Phones: stack photo and thumbnails above the text */
@@ -189,8 +196,8 @@ footer p, footer a { font-size: 12px; color: var(--muted); }
   td:has(> .name), td:has(> .profile-crop) { display: block; width: auto !important; max-width: none !important; }
   tr:has(> td > .profile-crop) { display: flex; flex-direction: column-reverse; }
   .profile-crop { max-width: 190px; margin: 8px auto 0; }
-  #selected-publications td, #other-publications td { display: block; width: auto !important; padding: 8px 16px !important; border-radius: 0 !important; }
-  #selected-publications tr, #other-publications tr { display: block; padding: 10px 0; }
+  #selected-publications td { display: block; width: auto !important; padding: 8px 16px !important; border-radius: 0 !important; }
+  #selected-publications tr { display: block; padding: 10px 0; }
   /* the frame takes the picture's own shape, so nothing sits off-centre inside it */
   .one { width: 100%; max-width: 320px; height: auto; margin: 0 auto; }
 }
