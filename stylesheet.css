@@ -174,6 +174,9 @@ span.highlight { background-color: #ffffd0; }
 .comparison-labels span { width: 50%; text-align: center; font-size: 11px; font-weight: 700; color: #111; line-height: 1.3; }
 .one .scope-comparison video { width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: contain; }
 
+.venue { font-weight: 700; color: #000; }
+.badge.note { background: var(--soft); color: var(--muted); }
+
 /* Other publications: text-only list */
 .publist { margin: 0 20px 12px; }
 .publist ul { margin: 0; padding: 0; list-style: none; }
